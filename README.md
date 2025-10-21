@@ -2,6 +2,17 @@
 
 This is a REST API I built for the HNG Backend Track Stage 1 assessment. It analyzes strings and stores information about them like length, character count, whether it's a palindrome, etc.
 
+## Live Demo
+
+🚀 **The API is live at:** https://web-production-8fba7.up.railway.app
+
+You can test it right now without installing anything! Just replace `http://127.0.0.1:8000` with the live URL in any of the examples below.
+
+For example:
+```bash
+curl https://web-production-8fba7.up.railway.app/strings
+```
+
 ## What Does It Do?
 
 You can send any string to the API and it will:
@@ -78,6 +89,11 @@ python manage.py migrate
 python manage.py runserver
 ```
 
+4. Open your browser and go to `http://127.0.0.1:8000/strings`
+
+You should see an empty list `{"data": [], "count": 0, "filters_applied": {}}`
+
+**Note:** The live production version is running at https://web-production-8fba7.up.railway.app if you want to test without running it locally!
 
 ## How to Use the API
 
